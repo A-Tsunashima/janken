@@ -1,0 +1,52 @@
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25/janken
+#1759589939
+cd janken
+res:130	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25/janken
+#1759590066
+gradle bootrun
+res:0	pwd:/c/Users/Akito/oithomes/isdev
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+res:0	pwd:/c/Users/Akito/oithomes/isdev
+res:2	pwd:/c/Users/Akito/oithomes/isdev
+#1759598730
+ssh-add -l
+res:0	pwd:/c/Users/Akito/oithomes/isdev
+#1759598739
+ls
+res:0	pwd:/c/Users/Akito/oithomes/isdev
+#1759598747
+pwd
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai
+#1759598759
+cd kadai
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai
+#1759598760
+ls
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598764
+cd isdev25
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598766
+ls
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598778
+ls janken
+res:1	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598841
+git config user.name
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598880
+git config --global user.name "A-Tsunashima"
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598883
+git config user.name
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598914
+git config --global user.email "e1b23054@oit.ac.jp"
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759598979
+git init
+res:0	pwd:/c/Users/Akito/oithomes/isdev/kadai/isdev25
+#1759599006
+git branch -m main
