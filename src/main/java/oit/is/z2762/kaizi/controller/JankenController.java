@@ -7,7 +7,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.ModelMap;
 import org.springframework.web.bind.annotation.GetMapping;
 //import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
+//import org.springframework.web.bind.annotation.RequestMapping;
 //import org.springframework.web.bind.annotation.RequestParam;
 
 //import oit.is.z2762.kaizi.model.Entry;
@@ -16,7 +16,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
  * /sample3へのリクエストを扱うクラス authenticateの設定をしていれば， /sample3へのアクセスはすべて認証が必要になる
  */
 @Controller
-@RequestMapping("/sample3")
 public class JankenController {
 
 //  @Autowired
