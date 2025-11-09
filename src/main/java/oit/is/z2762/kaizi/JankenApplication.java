@@ -1,4 +1,4 @@
-package oit.is.z2762.kaizi.janken;
+package oit.is.z2762.kaizi;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
