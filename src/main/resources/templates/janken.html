@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+  <meta charset="UTF-8">
+  <title>じゃんけん</title>
+</head>
+
+<body>
+
+  <!-- ログイン時のみ挨拶表示 -->
+  <h1>じゃんけん</h1>
+
+  <div th:if="${showGreeting}">
+    <p>Hi <span th:text="${loginUser}"></span>!</p>
+  </div>
+
+  <a th:href="@{/janken/グー}">グー</a> |
+  <a th:href="@{/janken/チョキ}">チョキ</a> |
+  <a th:href="@{/janken/パー}">パー</a>
+
+  <!-- 結果表示 -->
+  <div th:if="${showResult}">
+    <p>あなたの手：<span th:text="${userHand}"></span></p>
+    <p>相手の手：<span th:text="${cpuHand}"></span></p>
+    <p>結果：<span th:text="${result}"></span></p>
+  </div>
+
+  <p><a href="/logout">ログアウト</a></p>
+</body>
+
+</html>
